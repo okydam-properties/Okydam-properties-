@@ -1,1 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OKYDAM PROPERTIES</title>
+<style>
+body {font-family: Arial, sans-serif; margin:0; color:#222; background:#f5f5f5;}
+header {background:#123d2b; color:white; text-align:center; padding:30px 15px;}
+nav {background:#d6ad45; padding:15px; text-align:center;}
+nav a {color:#123d2b; margin:12px; text-decoration:none; font-weight:bold;}
+section {padding:35px 20px; text-align:center;}
+h2 {color:#123d2b;}
+.btn {background:#123d2b; color:white; padding:12px 22px; text-decoration:none; border-radius:5px;}
+footer {background:#123d2b; color:white; text-align:center; padding:20px;}
+</style>
+</head>
+<body>
+<header>
+<h1>OKYDAM PROPERTIES</h1>
+<p>Your Trusted Real Estate Partner in Nigeria</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About Us</a>
+<a href="#services">Our Services</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+<h2>Find Your Dream Property</h2>
+<p>Building Wealth Through Real Estate Opportunities Across Nigeria.</p>
+<a class="btn" href="#contact">Contact Us</a>
+</section>
+<section id="about">
+<h2>About OKYDAM PROPERTIES</h2>
+<p>Welcome to OKYDAM PROPERTIES. We are committed to helping individuals and investors discover valuable real estate opportunities across Nigeria.</p>
+<p>Our goal is to make property ownership, land acquisition and real estate investment easier and more accessible.</p>
+</section>
+<section id="services">
+<h2>Our Services</h2>
+<p>Property Sales</p>
+<p>Land Sales</p>
+<p>Property Rentals</p>
+<p>Real Estate Investment Opportunities</p>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Get in touch with OKYDAM PROPERTIES today to discuss your property needs.</p>
+</section>
+<footer>
+<p>© 2026 OKYDAM PROPERTIES. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
 
